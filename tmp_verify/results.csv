@@ -1,0 +1,4 @@
+password_label,sha1_hash,breached,breach_count,strength_score,strength_classification,entropy_bits,overall_risk,notes
+alice,5BAA61E4C9B93F3F0682250B6CF8331B7EE68FD8,True,1000,5,VERY_WEAK,37.6,HIGH,Bloom filter reported a possible match; verifying with SQLite exact lookup. | Add uppercase characters. | Add digits. | Add special characters. | Estimated entropy is low for a modern password. | Contains a common weak-password pattern.
+bob,D098ECEEF97E602CB8E188AF8EB37DDBE92B47F7,True,1,50,WEAK,64.71,MEDIUM,Bloom filter reported a possible match; verifying with SQLite exact lookup. | Add uppercase characters. | Add digits.
+carol,F8FC64008EDB8DD9D78ED48732BF047C3523DD80,False,0,60,MODERATE,82.36,LOW,Bloom filter precheck determined the hash is definitely not present. | Add uppercase characters. | Add digits.
